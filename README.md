@@ -1,5 +1,5 @@
 <h1 align="center">Camilo Álvarez</h1>
-<p align="center"><strong>Mercadeo y Publicidad en UDES · IA generativa aplicada a marketing</strong><br />
+<p align="center"><strong>Mercadeo y Publicidad en UDES · IA generativa aplicada a marketing y otros sectores</strong><br />
 Marca, BTL y prototipado digital.</p>
 
 <div align="center">
